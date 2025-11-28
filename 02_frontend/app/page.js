@@ -44,7 +44,7 @@ export default function Page() {
   return (
     <main className="container">
       <header className="header">
-        <h1 className="title">Products</h1>
+        <h1 className="title">6708219 - Products</h1>
         <p className="subtitle">Discover the best products available</p>
       </header>
 
